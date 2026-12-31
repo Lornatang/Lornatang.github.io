@@ -1,6 +1,6 @@
 # Static Blog Example
 
-Live demo: <https://lornatang.github.io/static-blog-example/>
+Live demo: <https://lornatang.github.io/field-notes/>
 
 A small, hand-built personal blog that uses the same files on **GitHub Pages** and **Cloudflare Pages**.
 
