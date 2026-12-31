@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Writing — Lin Chen</title>
+  <meta name="description" content="Field notes on static sites, interface design, and durable tools.">
+  <script src="../assets/theme-init.js"></script>
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+  <script src="../assets/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="../" aria-label="Lin Chen, home">
+        <span class="brand-mark" aria-hidden="true">LC</span>
+        <span class="brand-name">Lin Chen</span>
+      </a>
+      <nav class="site-nav" aria-label="Primary">
+        <a href="../#writing">Writing</a>
+        <a href="../#about">About</a>
+        <a href="./" aria-current="page">Notes</a>
+        <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch color theme" title="Switch color theme">
+          <span class="theme-dot" aria-hidden="true"></span>
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap archive-page">
+    <header class="archive-head">
+      <p class="kicker">Notes / 2026</p>
+      <h1>Writing</h1>
+      <p>Occasional notes on building for the web: static pages, reading interfaces, and the small decisions that make software feel considered.</p>
+    </header>
+    <div class="archive-list">
+      <a class="post-row" href="./static-first/">
+        <span class="num">01</span>
+        <div>
+          <div class="meta-line"><span>Practice note</span><span>6 min read</span><span>Dec 2026</span></div>
+          <h2>A static site that still feels alive</h2>
+          <p>Plain HTML, a careful CSS system, and a little JavaScript go a long way. A working example with an interactive figure and a deploy recipe for two free hosts.</p>
+          <div class="tag-row"><span>Static sites</span><span>Design systems</span><span>Deployment</span></div>
+        </div>
+        <span class="arrow" aria-hidden="true">→</span>
+      </a>
+    </div>
+    <section class="colophon" aria-labelledby="colophon-title">
+      <div>
+        <p class="kicker">Colophon</p>
+        <h2 id="colophon-title">Nothing hidden.</h2>
+      </div>
+      <p>This site is plain HTML, CSS, and JavaScript. No trackers, no external fonts, no framework. The same <code>site/</code> folder works with GitHub Pages and Cloudflare Pages; the only difference is which optional platform features wake up after deployment.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="footer-brand">
+        <a class="footer-name" href="../">Lin Chen — Field Notes</a>
+        <span class="footer-note">© <span data-year>2026</span> · Sample site</span>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="../">Home</a>
+        <a href="./static-first/">Latest note</a>
+        <a href="../go/github/">GitHub</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
