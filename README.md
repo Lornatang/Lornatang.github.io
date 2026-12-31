@@ -1,5 +1,7 @@
 # Static Blog Example
 
+Live demo: <https://lornatang.github.io/static-blog-example/>
+
 A small, hand-built personal blog that uses the same files on **GitHub Pages** and **Cloudflare Pages**.
 
 - No framework, no npm install, no build step, no external requests.
