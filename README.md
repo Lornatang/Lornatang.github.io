@@ -1,4 +1,4 @@
-# Static Blog Example
+# Field Notes
 
 Live demo: <https://lornatang.github.io/field-notes/>
 
@@ -12,7 +12,7 @@ A small, hand-built personal blog that uses the same files on **GitHub Pages** a
 ## Preview locally
 
 ```bash
-cd /Users/lcy/Downloads/static-blog-example
+cd ~/code/field-notes
 python3 -m http.server 8787 --directory site
 open http://127.0.0.1:8787/
 ```
@@ -20,7 +20,7 @@ open http://127.0.0.1:8787/
 ## Files
 
 ```text
-static-blog-example/
+field-notes/
 ├── .github/workflows/pages.yml   # GitHub Pages deployment (uploads ./site)
 ├── README.md
 └── site/                         # publish this directory
