@@ -1,8 +1,8 @@
-# Field Notes
+# Lin Chen — Personal Website
 
-Live demo: <https://lornatang.github.io/field-notes/>
+Live demo: <https://lornatang.github.io/lin-chen-site/>
 
-A small, hand-built personal blog that uses the same files on **GitHub Pages** and **Cloudflare Pages**.
+A small, hand-built personal website that uses the same files on **GitHub Pages** and **Cloudflare Pages**.
 
 - No framework, no npm install, no build step, no external requests.
 - Responsive layout, light/dark theme, reading progress, active table of contents, copy-to-clipboard, and an accessible tabbed interactive figure.
@@ -12,7 +12,7 @@ A small, hand-built personal blog that uses the same files on **GitHub Pages** a
 ## Preview locally
 
 ```bash
-cd ~/code/field-notes
+cd ~/code/lin-chen-site
 python3 -m http.server 8787 --directory site
 open http://127.0.0.1:8787/
 ```
@@ -20,7 +20,7 @@ open http://127.0.0.1:8787/
 ## Files
 
 ```text
-field-notes/
+lin-chen-site/
 ├── .github/workflows/pages.yml   # GitHub Pages deployment (uploads ./site)
 ├── README.md
 └── site/                         # publish this directory
