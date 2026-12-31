@@ -344,6 +344,9 @@ button { font: inherit; }
 .colophon p { color: var(--ink-soft); line-height: 1.76; margin: 0; }
 .colophon code { padding: 0.1em 0.32em; border: 1px solid var(--line); border-radius: 3px; background: var(--paper-dim); color: var(--ink); font-family: var(--mono); font-size: 0.86em; }
 
+/* Empty archive state */
+.archive-empty { margin: 0; padding: 26px 0; border-top: 1px solid var(--line); color: var(--muted); }
+
 /* 404 */
 .error-page { min-height: 68vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; padding-top: 70px; padding-bottom: 90px; }
 .error-page p:not(.kicker) { color: var(--ink-soft); max-width: 520px; }

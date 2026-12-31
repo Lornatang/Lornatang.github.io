@@ -5,7 +5,7 @@ Live demo: <https://lornatang.github.io/>
 A small, hand-built personal website that uses the same files on **GitHub Pages** and **Cloudflare Pages**.
 
 - No framework, no npm install, no build step, no external requests.
-- Responsive layout, light/dark theme, reading progress, active table of contents, copy-to-clipboard, and an accessible tabbed interactive figure.
+- Responsive layout and light/dark theme.
 - Cloudflare Pages extras: `_headers` (CSP + cache policy) and `_redirects` (true 302 redirects).
 - GitHub Pages: included workflow in `.github/workflows/pages.yml`; `/go/github/` falls back to a tiny meta-refresh page because GitHub Pages ignores `_redirects`.
 
@@ -25,10 +25,9 @@ Lornatang.github.io/
 ├── README.md
 └── site/                         # publish this directory
     ├── index.html                # homepage
-    ├── blog/index.html           # writing index
-    ├── blog/static-first/        # full article
+    ├── blog/index.html           # writing index (empty until posts are published)
     ├── go/github/index.html      # GitHub Pages redirect fallback
-    ├── assets/                   # style.css, post.css, site.js, post.js, theme-init.js
+    ├── assets/                   # style.css, site.js, theme-init.js
     ├── 404.html
     ├── _headers                  # Cloudflare Pages only
     ├── _redirects                # Cloudflare Pages only
@@ -58,13 +57,13 @@ Direct upload without Git also works: upload the contents of `site/` as the proj
 
 ## Customize
 
-- Edit the copy in `site/index.html`, `site/blog/index.html`, and `site/blog/static-first/index.html`.
+- Edit the copy in `site/index.html` and `site/blog/index.html`.
 - Change colors and typography tokens at the top of `site/assets/style.css` (`:root` and `[data-theme="dark"]`).
 - Toggle light/dark in the header; preference is stored in `localStorage` under `theme`.
 - Edit `site/_redirects` for Cloudflare redirects. If you add a redirect, also add a small fallback page under `site/go/.../index.html` if it needs to work on GitHub Pages.
 - Replace `site/robots.txt`; add a sitemap after you know your final canonical domain.
 
-## Platform differences in this example
+## Platform differences
 
 | Feature | GitHub Pages | Cloudflare Pages |
 |---|---|---|
