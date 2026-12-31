@@ -405,6 +405,9 @@ button { font: inherit; }
   gap: clamp(36px, 7vw, 90px);
 }
 .about-links .facts { margin-top: 14px; }
+.focus-block { margin-top: 26px; }
+.focus-block .kicker { margin-bottom: 0; }
+.focus-block .tag-row { margin-top: 12px; }
 .prose-stack a, .facts a { color: var(--ink); text-decoration-color: var(--accent); text-underline-offset: 3px; }
 .prose-stack a:hover, .facts a:hover { color: var(--accent); }
 
