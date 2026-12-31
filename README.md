@@ -2,7 +2,7 @@
 
 Live demo: <https://lornatang.github.io/>
 
-A small, hand-built personal website that uses the same files on **GitHub Pages** and **Cloudflare Pages**.
+A small, hand-built personal website that uses the same files on **GitHub Pages** and **Cloudflare Pages**. The homepage is organized around selected work, with a dedicated About page and a writing section.
 
 - No framework, no npm install, no build step, no external requests.
 - Responsive layout and light/dark theme.
@@ -24,7 +24,8 @@ Lornatang.github.io/
 ├── .github/workflows/pages.yml   # GitHub Pages deployment (uploads ./site)
 ├── README.md
 └── site/                         # publish this directory
-    ├── index.html                # homepage
+    ├── index.html                # Project-first homepage
+    ├── about/index.html          # About page
     ├── blog/index.html           # writing index (empty until posts are published)
     ├── go/github/index.html      # GitHub Pages redirect fallback
     ├── assets/                   # style.css, site.js, theme-init.js
@@ -57,7 +58,7 @@ Direct upload without Git also works: upload the contents of `site/` as the proj
 
 ## Customize
 
-- Edit the copy in `site/index.html` and `site/blog/index.html`.
+- Edit the copy in `site/index.html`, `site/about/index.html`, and `site/blog/index.html`.
 - Change colors and typography tokens at the top of `site/assets/style.css` (`:root` and `[data-theme="dark"]`).
 - Toggle light/dark in the header; preference is stored in `localStorage` under `theme`.
 - Edit `site/_redirects` for Cloudflare redirects. If you add a redirect, also add a small fallback page under `site/go/.../index.html` if it needs to work on GitHub Pages.
