@@ -1,6 +1,6 @@
-# Lin Chen — Personal Website
+# Lornatang.github.io
 
-Live demo: <https://lornatang.github.io/lin-chen-site/>
+Live demo: <https://lornatang.github.io/>
 
 A small, hand-built personal website that uses the same files on **GitHub Pages** and **Cloudflare Pages**.
 
@@ -12,7 +12,7 @@ A small, hand-built personal website that uses the same files on **GitHub Pages*
 ## Preview locally
 
 ```bash
-cd ~/code/lin-chen-site
+cd ~/code/Lornatang.github.io
 python3 -m http.server 8787 --directory site
 open http://127.0.0.1:8787/
 ```
@@ -20,7 +20,7 @@ open http://127.0.0.1:8787/
 ## Files
 
 ```text
-lin-chen-site/
+Lornatang.github.io/
 ├── .github/workflows/pages.yml   # GitHub Pages deployment (uploads ./site)
 ├── README.md
 └── site/                         # publish this directory
