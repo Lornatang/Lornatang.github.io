@@ -26,7 +26,7 @@ Lornatang.github.io/
 └── site/                         # publish this directory
     ├── index.html                # homepage
     ├── blog/index.html           # writing index
-    ├── blog/static-first/        # full sample article
+    ├── blog/static-first/        # full article
     ├── go/github/index.html      # GitHub Pages redirect fallback
     ├── assets/                   # style.css, post.css, site.js, post.js, theme-init.js
     ├── 404.html
@@ -58,7 +58,7 @@ Direct upload without Git also works: upload the contents of `site/` as the proj
 
 ## Customize
 
-- Replace the demo persona (`Lin Chen`) and copy in `site/index.html`, `site/blog/index.html`, and `site/blog/static-first/index.html`.
+- Edit the copy in `site/index.html`, `site/blog/index.html`, and `site/blog/static-first/index.html`.
 - Change colors and typography tokens at the top of `site/assets/style.css` (`:root` and `[data-theme="dark"]`).
 - Toggle light/dark in the header; preference is stored in `localStorage` under `theme`.
 - Edit `site/_redirects` for Cloudflare redirects. If you add a redirect, also add a small fallback page under `site/go/.../index.html` if it needs to work on GitHub Pages.
